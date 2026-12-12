@@ -8,16 +8,13 @@
     "scheme": "sleepmixer",
     "userInterfaceStyle": "dark",
     "backgroundColor": "#070A10",
-    "splash": {
-      "image": "./assets/images/splash-icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#070A10"
-    },
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.bimasandika.sleepmixer",
       "infoPlist": {
-        "UIBackgroundModes": ["audio"]
+        "UIBackgroundModes": [
+          "audio"
+        ]
       }
     },
     "android": {
@@ -25,26 +22,29 @@
       "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#070A10",
-        "foregroundImage": "./assets/images/adaptive-icon.png"
+        "foregroundImage": "./assets/images/icon.png"
       },
       "permissions": [
         "android.permission.WAKE_LOCK",
         "android.permission.FOREGROUND_SERVICE",
         "com.android.vending.BILLING",
-        "android.permission.RECORD_AUDIO",
         "android.permission.MODIFY_AUDIO_SETTINGS"
       ],
-      "blockedPermissions": ["android.permission.RECORD_AUDIO"],
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO"
+      ],
       "predictiveBackGestureEnabled": false
     },
     "plugins": [
-      "expo-av",
+      "expo-audio",
       [
         "react-native-google-mobile-ads",
         {
           "androidAppId": "ca-app-pub-3940256099942544~3347511713"
         }
-      ]
+      ],
+      "expo-build-properties",
+      "expo-asset"
     ],
     "extra": {
       "eas": {
